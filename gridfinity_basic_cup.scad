@@ -20,7 +20,7 @@ depth = 1; //0.5
 // Z dimension excluding lip if enabled (multiples of 7mm)
 height = 3; //0.1
 // Fill in solid block (overrides all following options)
-filled_in = false; 
+filled_in = false;
 // Wall thickness of outer walls. default, height < 8 0.95, height < 16 1.2, height > 16 1.6 (Zack's design is 0.95 mm)
 wall_thickness = 0;  // .01
 // Remove some or all of lip
@@ -50,7 +50,7 @@ vertical_separator_config = "10.5|21|42|50|60";
 horizontal_irregular_subdivisions = false;
 // Separator positions are defined in terms of grid units from the left end
 horizontal_separator_config = "10.5|21|42|50|60";
-      
+
 /* [Base] */
 // (Zack's design uses magnet diameter of 6.5)
 magnet_diameter = 0;  // .1
@@ -66,7 +66,7 @@ box_corner_attachments_only = true;
 floor_thickness = 0.7;
 cavity_floor_radius = -1;// .1
 // Efficient floor option saves material and time, but the internal floor is not flat
-efficient_floor = "off";//["off","on","rounded","smooth"] 
+efficient_floor = "off";//["off","on","rounded","smooth"]
 // Enable to subdivide bottom pads to allow half-cell offsets
 half_pitch = false;
 // Removes the internal grid from base the shape
@@ -119,7 +119,7 @@ wallpattern_walls=[
     wallpattern_walls_right
   ];
 // Add the pattern to the dividers
-wallpattern_dividers_enabled=false; 
+wallpattern_dividers_enabled=false;
 //Number of sides of the hole op
 wallpattern_hole_sides = 6; //[4:square, 6:Hex, 64:circle]
 //Size of the hole
@@ -192,7 +192,7 @@ module gridfinity_basic_cup(
   horizontal_separator_bend_separation=horizontal_separator_bend_separation,
   horizontal_separator_cut_depth=horizontal_separator_cut_depth,
   horizontal_irregular_subdivisions=horizontal_irregular_subdivisions,
-  horizontal_separator_config=horizontal_separator_config, 
+  horizontal_separator_config=horizontal_separator_config,
   magnet_diameter=magnet_diameter,
   screw_depth=screw_depth,
   center_magnet_diameter=center_magnet_diameter,
@@ -257,15 +257,15 @@ module gridfinity_basic_cup(
       vertical_separator_bend_angle=vertical_separator_bend_angle,
       vertical_separator_bend_separation=vertical_separator_bend_separation,
       vertical_separator_cut_depth=vertical_separator_cut_depth,
-      vertical_separator_positions=vertical_irregular_subdivisions 
-        ? vertical_separator_config 
+      vertical_separator_positions=vertical_irregular_subdivisions
+        ? vertical_separator_config
         : splitChamber(vertical_chambers-1, width),
       horizontal_separator_bend_position=horizontal_separator_bend_position,
       horizontal_separator_bend_angle=horizontal_separator_bend_angle,
       horizontal_separator_bend_separation=horizontal_separator_bend_separation,
       horizontal_separator_cut_depth=horizontal_separator_cut_depth,
-      horizontal_separator_positions=horizontal_irregular_subdivisions 
-        ? horizontal_separator_config 
+      horizontal_separator_positions=horizontal_irregular_subdivisions
+        ? horizontal_separator_config
         : splitChamber(horizontal_chambers-1, depth),
       half_pitch=half_pitch,
       lip_style=lip_style,
@@ -278,10 +278,10 @@ module gridfinity_basic_cup(
       tapered_setback = tapered_setback,
       wallpattern_enabled=wallpattern_enabled,
       wallpattern_style=wallpattern_style,
-      wallpattern_walls=wallpattern_walls, 
+      wallpattern_walls=wallpattern_walls,
       wallpattern_dividers_enabled=wallpattern_dividers_enabled,
       wallpattern_hole_sides=wallpattern_hole_sides,
-      wallpattern_hole_size=wallpattern_hole_size, 
+      wallpattern_hole_size=wallpattern_hole_size,
       wallpattern_hole_spacing=wallpattern_hole_spacing,
       wallpattern_fill=wallpattern_fill,
       wallpattern_voronoi_noise=wallpattern_voronoi_noise,
